@@ -1,0 +1,7 @@
+order_id,customer,amount,qty,is_member
+1001,asha rao,249.50,3,TRUE
+1002,ravi k,abc,1,false
+1003,meera s,45.25,two,true
+1004,kiran p,,1,TRUE
+1005,anil,1200,,False
+1006,divya,60,2,true

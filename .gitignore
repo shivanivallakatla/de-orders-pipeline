@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Pipeline output files (generated on each run)
+clean_order_file.csv
+rejected_order_file.json
