@@ -13,9 +13,16 @@ class OrderBatch:
         return sum(1 for o in self.orders if o["is_member"])
 
     def biggest(self):
+        if self.count() == 0:
+            return None
         return max(self.orders, key = lambda o: o["total"])
 
     def summary(self):
+        big = self.biggest()
+        if big is None:
+            biggest_id = 0
+        else:
+            biggest_id = big['order_id']
         return (
-            f"{self.count()} : orders | ${self.revenue():.2f} : revenue | {self.members()} : members | {self.biggest()["order_id"]} : biggest"
+            f"{self.count()} : orders | ${self.revenue():.2f} : revenue | {self.members()} : members | {biggest_id} : biggest"
         )
