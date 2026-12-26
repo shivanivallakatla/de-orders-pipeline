@@ -224,3 +224,6 @@ __marimo__/
 
 # Pipeline output files (generated on each run)
 output/
+
+.vscode/
+git rm -r --cached .vscode
